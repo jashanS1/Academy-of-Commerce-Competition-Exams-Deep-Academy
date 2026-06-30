@@ -1,0 +1,1480 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Deep Academy – Expert coaching for +1, +2 Commerce, B.Com, M.Com, CA, CS, ICWA, UPSC & UGC-NET in Patiala, Punjab. 4.9★ Google rated. Admissions Open.">
+    <meta name="keywords" content="Commerce coaching Patiala, CA coaching, CS coaching, UPSC Patiala, UGC-NET, Deep Academy, coaching institute Patiala">
+    <meta name="author" content="Deep Academy">
+    <meta property="og:title" content="Deep Academy – Master Commerce & Competitive Exams">
+    <meta property="og:description" content="Expert coaching for Commerce, CA, CS, ICWA, UPSC & UGC-NET in Patiala. 4.9★ Google Rated.">
+    <meta property="og:type" content="website">
+    <title>Deep Academy – Commerce & Competition Exams Coaching | Patiala</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            50: '#eef2f7',
+                            100: '#d4dce8',
+                            200: '#a9b9d1',
+                            300: '#7e96ba',
+                            400: '#5373a3',
+                            500: '#2d5186',
+                            600: '#1a3a6b',
+                            700: '#0f2952',
+                            800: '#0a1e3d',
+                            900: '#061428',
+                            950: '#030b16',
+                        },
+                        gold: {
+                            50: '#fefbf0',
+                            100: '#fdf4d4',
+                            200: '#fbe8a5',
+                            300: '#f8d96e',
+                            400: '#f5c842',
+                            500: '#d4a831',
+                            600: '#b8912a',
+                            700: '#926f1f',
+                            800: '#6e5318',
+                            900: '#4a3810',
+                        }
+                    },
+                    fontFamily: {
+                        heading: ['Playfair Display', 'serif'],
+                        body: ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in-up': 'fadeInUp 0.6s ease-out forwards',
+                        'fade-in': 'fadeIn 0.8s ease-out forwards',
+                        'slide-in-left': 'slideInLeft 0.6s ease-out forwards',
+                        'slide-in-right': 'slideInRight 0.6s ease-out forwards',
+                        'pulse-gold': 'pulseGold 2s ease-in-out infinite',
+                        'float': 'float 3s ease-in-out infinite',
+                        'shimmer': 'shimmer 2s linear infinite',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes slideInLeft {
+            from { opacity: 0; transform: translateX(-60px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes slideInRight {
+            from { opacity: 0; transform: translateX(60px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes pulseGold {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(212, 168, 49, 0.4); }
+            50% { box-shadow: 0 0 0 15px rgba(212, 168, 49, 0); }
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        @keyframes shimmer {
+            0% { background-position: -200% center; }
+            100% { background-position: 200% center; }
+        }
+        @keyframes countUp {
+            from { opacity: 0; transform: scale(0.5); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        /* Scroll reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .reveal-left {
+            opacity: 0;
+            transform: translateX(-60px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal-left.active {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        .reveal-right {
+            opacity: 0;
+            transform: translateX(60px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal-right.active {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        /* Gold shimmer text */
+        .gold-shimmer {
+            background: linear-gradient(90deg, #d4a831, #f5c842, #d4a831, #f5c842);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: shimmer 3s linear infinite;
+        }
+
+        /* Hero gradient overlay */
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(6,20,40,0.95) 0%, rgba(15,41,82,0.9) 40%, rgba(26,58,107,0.85) 70%, rgba(45,81,134,0.8) 100%);
+        }
+
+        /* Card hover effects */
+        .course-card {
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .course-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px -12px rgba(6, 20, 40, 0.25);
+        }
+        .course-card:hover .card-icon {
+            transform: scale(1.1) rotate(5deg);
+        }
+        .card-icon {
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        /* Feature card */
+        .feature-card {
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px -12px rgba(6, 20, 40, 0.2);
+        }
+        .feature-card:hover .feature-icon {
+            background: linear-gradient(135deg, #d4a831, #f5c842);
+            color: white;
+            transform: scale(1.1);
+        }
+        .feature-icon {
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        /* Testimonial card */
+        .testimonial-card {
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px -12px rgba(6, 20, 40, 0.15);
+        }
+
+        /* Gallery */
+        .gallery-item {
+            transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+            overflow: hidden;
+        }
+        .gallery-item:hover {
+            transform: scale(1.02);
+        }
+        .gallery-item:hover img {
+            transform: scale(1.08);
+        }
+        .gallery-item img {
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .gallery-item .gallery-overlay {
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        /* Sticky nav styles */
+        .nav-scrolled {
+            background: rgba(6, 20, 40, 0.98) !important;
+            backdrop-filter: blur(20px);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Mobile menu */
+        .mobile-menu {
+            transform: translateX(100%);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .mobile-menu.open {
+            transform: translateX(0);
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0a1e3d; }
+        ::-webkit-scrollbar-thumb { background: #d4a831; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #f5c842; }
+
+        /* Section divider */
+        .section-divider {
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, #d4a831, #f5c842);
+            border-radius: 2px;
+        }
+
+        /* Floating WhatsApp */
+        .whatsapp-float {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        /* Counter animation */
+        .counter-value {
+            display: inline-block;
+        }
+
+        /* Lightbox */
+        .lightbox {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            background: rgba(0,0,0,0.9);
+            align-items: center;
+            justify-content: center;
+        }
+        .lightbox.active {
+            display: flex;
+        }
+
+        /* Badge shine */
+        .badge-shine {
+            position: relative;
+            overflow: hidden;
+        }
+        .badge-shine::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent 40%, rgba(255,255,255,0.1) 50%, transparent 60%);
+            animation: shimmer 3s linear infinite;
+        }
+
+        /* Form focus styles */
+        .form-input:focus {
+            border-color: #d4a831;
+            box-shadow: 0 0 0 3px rgba(212, 168, 49, 0.15);
+        }
+
+        /* Particle dots */
+        .particle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: rgba(212, 168, 49, 0.3);
+            border-radius: 50%;
+            animation: float 4s ease-in-out infinite;
+        }
+    </style>
+</head>
+
+<body class="bg-white text-navy-900 antialiased">
+
+    <!-- ===================== NAVIGATION ===================== -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 bg-transparent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="#hero" class="flex items-center gap-3 group">
+                    <div class="w-12 h-12 bg-gradient-to-br from-gold-400 to-gold-600 rounded-xl flex items-center justify-center shadow-lg group-hover:shadow-gold-400/30 transition-shadow duration-300">
+                        <span class="text-navy-900 font-heading font-bold text-xl">D</span>
+                    </div>
+                    <div class="hidden sm:block">
+                        <p class="text-white font-heading font-bold text-lg leading-tight">Deep Academy</p>
+                        <p class="text-gold-400 text-xs tracking-wider uppercase">Commerce & Competition</p>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav -->
+                <div class="hidden lg:flex items-center gap-8">
+                    <a href="#hero" class="text-white/80 hover:text-gold-400 transition-colors duration-300 text-sm font-medium">Home</a>
+                    <a href="#courses" class="text-white/80 hover:text-gold-400 transition-colors duration-300 text-sm font-medium">Courses</a>
+                    <a href="#why-us" class="text-white/80 hover:text-gold-400 transition-colors duration-300 text-sm font-medium">Why Us</a>
+                    <a href="#achievements" class="text-white/80 hover:text-gold-400 transition-colors duration-300 text-sm font-medium">Achievements</a>
+                    <a href="#reviews" class="text-white/80 hover:text-gold-400 transition-colors duration-300 text-sm font-medium">Reviews</a>
+                    <a href="#gallery" class="text-white/80 hover:text-gold-400 transition-colors duration-300 text-sm font-medium">Gallery</a>
+                    <a href="#contact" class="text-white/80 hover:text-gold-400 transition-colors duration-300 text-sm font-medium">Contact</a>
+                    <a href="tel:07009288601" class="bg-gradient-to-r from-gold-400 to-gold-500 text-navy-900 px-6 py-2.5 rounded-full text-sm font-bold hover:shadow-lg hover:shadow-gold-400/30 transition-all duration-300 flex items-center gap-2">
+                        <i data-lucide="phone" class="w-4 h-4"></i>
+                        Call Now
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="menuBtn" class="lg:hidden text-white p-2" aria-label="Toggle menu">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="mobile-menu fixed top-0 right-0 w-80 h-full bg-navy-900/98 backdrop-blur-xl z-50 p-8 lg:hidden">
+            <button id="closeMenu" class="absolute top-6 right-6 text-white" aria-label="Close menu">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+            <div class="flex flex-col gap-6 mt-16">
+                <a href="#hero" class="text-white hover:text-gold-400 text-lg font-medium mobile-link">Home</a>
+                <a href="#courses" class="text-white hover:text-gold-400 text-lg font-medium mobile-link">Courses</a>
+                <a href="#why-us" class="text-white hover:text-gold-400 text-lg font-medium mobile-link">Why Us</a>
+                <a href="#achievements" class="text-white hover:text-gold-400 text-lg font-medium mobile-link">Achievements</a>
+                <a href="#reviews" class="text-white hover:text-gold-400 text-lg font-medium mobile-link">Reviews</a>
+                <a href="#gallery" class="text-white hover:text-gold-400 text-lg font-medium mobile-link">Gallery</a>
+                <a href="#contact" class="text-white hover:text-gold-400 text-lg font-medium mobile-link">Contact</a>
+                <hr class="border-white/10">
+                <a href="tel:07009288601" class="bg-gradient-to-r from-gold-400 to-gold-500 text-navy-900 px-6 py-3 rounded-full text-center font-bold">
+                    📞 Call Now
+                </a>
+                <a href="https://wa.me/917009288601" target="_blank" class="bg-green-500 text-white px-6 py-3 rounded-full text-center font-bold">
+                    💬 WhatsApp
+                </a>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- ===================== HERO SECTION ===================== -->
+    <section id="hero" class="relative min-h-screen flex items-center overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0">
+            <img src="images/hero-bg.png" alt="Deep Academy Background" class="w-full h-full object-cover">
+            <div class="hero-gradient absolute inset-0"></div>
+        </div>
+
+        <!-- Decorative particles -->
+        <div class="particle" style="top:15%; left:10%; animation-delay:0s;"></div>
+        <div class="particle" style="top:25%; left:85%; animation-delay:1s; width:6px; height:6px;"></div>
+        <div class="particle" style="top:60%; left:5%; animation-delay:2s;"></div>
+        <div class="particle" style="top:70%; left:90%; animation-delay:0.5s; width:5px; height:5px;"></div>
+        <div class="particle" style="top:40%; left:75%; animation-delay:1.5s;"></div>
+        <div class="particle" style="top:80%; left:30%; animation-delay:2.5s; width:3px; height:3px;"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32">
+            <div class="max-w-3xl">
+                <!-- Admissions badge -->
+                <div class="inline-flex items-center gap-2 bg-gold-400/15 border border-gold-400/30 rounded-full px-5 py-2 mb-8 animate-fade-in badge-shine">
+                    <span class="w-2 h-2 bg-gold-400 rounded-full animate-pulse"></span>
+                    <span class="text-gold-400 text-sm font-semibold tracking-wide uppercase">Admissions Open 2025-26</span>
+                </div>
+
+                <h1 class="font-heading text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-tight mb-6" style="animation: fadeInUp 0.8s ease-out forwards;">
+                    Master Commerce & <br>
+                    <span class="gold-shimmer">Competitive Exams</span><br>
+                    with Expert Faculty
+                </h1>
+
+                <p class="text-lg sm:text-xl text-white/70 mb-10 max-w-2xl leading-relaxed" style="animation: fadeInUp 0.8s 0.2s ease-out both;">
+                    Expert coaching for +1, +2 Commerce, B.Com, M.Com, CA, CS, ICWA, UPSC & UGC-NET under one roof at Patiala's most trusted academy.
+                </p>
+
+                <!-- CTA Buttons -->
+                <div class="flex flex-wrap gap-4 mb-12" style="animation: fadeInUp 0.8s 0.4s ease-out both;">
+                    <a href="tel:07009288601" class="group bg-gradient-to-r from-gold-400 to-gold-500 text-navy-900 px-8 py-4 rounded-full text-base font-bold hover:shadow-2xl hover:shadow-gold-400/30 transition-all duration-300 flex items-center gap-3 animate-pulse-gold">
+                        <i data-lucide="phone" class="w-5 h-5"></i>
+                        Call Now
+                        <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                    <a href="#contact" class="group bg-white/10 backdrop-blur-sm border border-white/20 text-white px-8 py-4 rounded-full text-base font-bold hover:bg-white/20 transition-all duration-300 flex items-center gap-3">
+                        <i data-lucide="send" class="w-5 h-5"></i>
+                        Enquire Now
+                        <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+
+                <!-- Trust badges -->
+                <div class="flex flex-wrap gap-4" style="animation: fadeInUp 0.8s 0.6s ease-out both;">
+                    <div class="flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-xl px-4 py-3 border border-white/10">
+                        <span class="text-gold-400 text-lg">⭐</span>
+                        <div>
+                            <p class="text-white font-bold text-sm">4.9 Rating</p>
+                            <p class="text-white/50 text-xs">Google Reviews</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-xl px-4 py-3 border border-white/10">
+                        <i data-lucide="award" class="w-5 h-5 text-gold-400"></i>
+                        <div>
+                            <p class="text-white font-bold text-sm">Experienced</p>
+                            <p class="text-white/50 text-xs">Expert Faculty</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-xl px-4 py-3 border border-white/10">
+                        <i data-lucide="book-open" class="w-5 h-5 text-gold-400"></i>
+                        <div>
+                            <p class="text-white font-bold text-sm">Admissions</p>
+                            <p class="text-white/50 text-xs">Now Open</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10" style="animation: float 2s ease-in-out infinite;">
+            <a href="#courses" class="flex flex-col items-center gap-2 text-white/50 hover:text-gold-400 transition-colors">
+                <span class="text-xs tracking-widest uppercase">Explore</span>
+                <i data-lucide="chevron-down" class="w-5 h-5"></i>
+            </a>
+        </div>
+    </section>
+
+
+    <!-- ===================== COURSES SECTION ===================== -->
+    <section id="courses" class="py-24 bg-gradient-to-b from-white to-navy-50/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section header -->
+            <div class="text-center mb-16 reveal">
+                <span class="text-gold-500 font-semibold text-sm tracking-widest uppercase">Our Programs</span>
+                <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-bold text-navy-900 mt-3 mb-4">
+                    Courses We Offer
+                </h2>
+                <div class="section-divider mx-auto mb-6"></div>
+                <p class="text-navy-600 max-w-2xl mx-auto text-lg">
+                    Comprehensive coaching programs designed to build strong foundations and deliver outstanding exam results.
+                </p>
+            </div>
+
+            <!-- Course Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+
+                <!-- +1 Commerce -->
+                <div class="course-card bg-white rounded-2xl p-6 border border-navy-100/50 shadow-sm reveal" style="transition-delay: 0.05s;">
+                    <div class="card-icon w-14 h-14 bg-gradient-to-br from-navy-600 to-navy-800 rounded-xl flex items-center justify-center mb-5 shadow-lg">
+                        <i data-lucide="book-open" class="w-6 h-6 text-gold-400"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-navy-900 mb-2">+1 Commerce</h3>
+                    <p class="text-navy-500 text-sm mb-4 leading-relaxed">Build a strong foundation in commerce fundamentals including Accountancy, Business Studies & Economics.</p>
+                    <div class="flex items-center gap-2 text-sm text-navy-400 mb-5">
+                        <i data-lucide="clock" class="w-4 h-4"></i>
+                        <span>1 Year Program</span>
+                    </div>
+                    <a href="#contact" class="w-full inline-flex items-center justify-center gap-2 bg-navy-50 hover:bg-gradient-to-r hover:from-gold-400 hover:to-gold-500 hover:text-navy-900 text-navy-700 font-semibold py-3 rounded-xl transition-all duration-300 text-sm">
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        Enquire Now
+                    </a>
+                </div>
+
+                <!-- +2 Commerce -->
+                <div class="course-card bg-white rounded-2xl p-6 border border-navy-100/50 shadow-sm reveal" style="transition-delay: 0.1s;">
+                    <div class="card-icon w-14 h-14 bg-gradient-to-br from-navy-600 to-navy-800 rounded-xl flex items-center justify-center mb-5 shadow-lg">
+                        <i data-lucide="graduation-cap" class="w-6 h-6 text-gold-400"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-navy-900 mb-2">+2 Commerce</h3>
+                    <p class="text-navy-500 text-sm mb-4 leading-relaxed">Advanced commerce preparation with focus on board exam excellence and competitive readiness.</p>
+                    <div class="flex items-center gap-2 text-sm text-navy-400 mb-5">
+                        <i data-lucide="clock" class="w-4 h-4"></i>
+                        <span>1 Year Program</span>
+                    </div>
+                    <a href="#contact" class="w-full inline-flex items-center justify-center gap-2 bg-navy-50 hover:bg-gradient-to-r hover:from-gold-400 hover:to-gold-500 hover:text-navy-900 text-navy-700 font-semibold py-3 rounded-xl transition-all duration-300 text-sm">
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        Enquire Now
+                    </a>
+                </div>
+
+                <!-- B.Com -->
+                <div class="course-card bg-white rounded-2xl p-6 border border-navy-100/50 shadow-sm reveal" style="transition-delay: 0.15s;">
+                    <div class="card-icon w-14 h-14 bg-gradient-to-br from-navy-600 to-navy-800 rounded-xl flex items-center justify-center mb-5 shadow-lg">
+                        <i data-lucide="briefcase" class="w-6 h-6 text-gold-400"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-navy-900 mb-2">B.Com</h3>
+                    <p class="text-navy-500 text-sm mb-4 leading-relaxed">Comprehensive B.Com coaching covering all subjects with exam-oriented preparation strategies.</p>
+                    <div class="flex items-center gap-2 text-sm text-navy-400 mb-5">
+                        <i data-lucide="clock" class="w-4 h-4"></i>
+                        <span>3 Year Program</span>
+                    </div>
+                    <a href="#contact" class="w-full inline-flex items-center justify-center gap-2 bg-navy-50 hover:bg-gradient-to-r hover:from-gold-400 hover:to-gold-500 hover:text-navy-900 text-navy-700 font-semibold py-3 rounded-xl transition-all duration-300 text-sm">
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        Enquire Now
+                    </a>
+                </div>
+
+                <!-- M.Com -->
+                <div class="course-card bg-white rounded-2xl p-6 border border-navy-100/50 shadow-sm reveal" style="transition-delay: 0.2s;">
+                    <div class="card-icon w-14 h-14 bg-gradient-to-br from-navy-600 to-navy-800 rounded-xl flex items-center justify-center mb-5 shadow-lg">
+                        <i data-lucide="library" class="w-6 h-6 text-gold-400"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-navy-900 mb-2">M.Com</h3>
+                    <p class="text-navy-500 text-sm mb-4 leading-relaxed">Advanced master's level commerce coaching for career advancement and higher studies.</p>
+                    <div class="flex items-center gap-2 text-sm text-navy-400 mb-5">
+                        <i data-lucide="clock" class="w-4 h-4"></i>
+                        <span>2 Year Program</span>
+                    </div>
+                    <a href="#contact" class="w-full inline-flex items-center justify-center gap-2 bg-navy-50 hover:bg-gradient-to-r hover:from-gold-400 hover:to-gold-500 hover:text-navy-900 text-navy-700 font-semibold py-3 rounded-xl transition-all duration-300 text-sm">
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        Enquire Now
+                    </a>
+                </div>
+
+                <!-- CA Foundation -->
+                <div class="course-card bg-white rounded-2xl p-6 border border-gold-200/50 shadow-sm relative overflow-hidden reveal" style="transition-delay: 0.25s;">
+                    <div class="absolute top-3 right-3 bg-gradient-to-r from-gold-400 to-gold-500 text-navy-900 text-xs font-bold px-3 py-1 rounded-full">Popular</div>
+                    <div class="card-icon w-14 h-14 bg-gradient-to-br from-gold-500 to-gold-600 rounded-xl flex items-center justify-center mb-5 shadow-lg">
+                        <i data-lucide="calculator" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-navy-900 mb-2">CA Foundation</h3>
+                    <p class="text-navy-500 text-sm mb-4 leading-relaxed">Begin your Chartered Accountancy journey with expert guidance for CA Foundation exams.</p>
+                    <div class="flex items-center gap-2 text-sm text-navy-400 mb-5">
+                        <i data-lucide="clock" class="w-4 h-4"></i>
+                        <span>8 Months Program</span>
+                    </div>
+                    <a href="#contact" class="w-full inline-flex items-center justify-center gap-2 bg-gradient-to-r from-gold-400 to-gold-500 text-navy-900 font-semibold py-3 rounded-xl hover:shadow-lg hover:shadow-gold-400/30 transition-all duration-300 text-sm">
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        Enquire Now
+                    </a>
+                </div>
+
+                <!-- CA Intermediate -->
+                <div class="course-card bg-white rounded-2xl p-6 border border-gold-200/50 shadow-sm relative overflow-hidden reveal" style="transition-delay: 0.3s;">
+                    <div class="absolute top-3 right-3 bg-gradient-to-r from-gold-400 to-gold-500 text-navy-900 text-xs font-bold px-3 py-1 rounded-full">Popular</div>
+                    <div class="card-icon w-14 h-14 bg-gradient-to-br from-gold-500 to-gold-600 rounded-xl flex items-center justify-center mb-5 shadow-lg">
+                        <i data-lucide="trending-up" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-navy-900 mb-2">CA Intermediate</h3>
+                    <p class="text-navy-500 text-sm mb-4 leading-relaxed">Advanced CA coaching with in-depth subject coverage, mock tests & performance tracking.</p>
+                    <div class="flex items-center gap-2 text-sm text-navy-400 mb-5">
+                        <i data-lucide="clock" class="w-4 h-4"></i>
+                        <span>10 Months Program</span>
+                    </div>
+                    <a href="#contact" class="w-full inline-flex items-center justify-center gap-2 bg-gradient-to-r from-gold-400 to-gold-500 text-navy-900 font-semibold py-3 rounded-xl hover:shadow-lg hover:shadow-gold-400/30 transition-all duration-300 text-sm">
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        Enquire Now
+                    </a>
+                </div>
+
+                <!-- CS -->
+                <div class="course-card bg-white rounded-2xl p-6 border border-navy-100/50 shadow-sm reveal" style="transition-delay: 0.35s;">
+                    <div class="card-icon w-14 h-14 bg-gradient-to-br from-navy-600 to-navy-800 rounded-xl flex items-center justify-center mb-5 shadow-lg">
+                        <i data-lucide="scale" class="w-6 h-6 text-gold-400"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-navy-900 mb-2">CS (Company Secretary)</h3>
+                    <p class="text-navy-500 text-sm mb-4 leading-relaxed">Professional CS exam preparation with corporate law expertise and practical training.</p>
+                    <div class="flex items-center gap-2 text-sm text-navy-400 mb-5">
+                        <i data-lucide="clock" class="w-4 h-4"></i>
+                        <span>12 Months Program</span>
+                    </div>
+                    <a href="#contact" class="w-full inline-flex items-center justify-center gap-2 bg-navy-50 hover:bg-gradient-to-r hover:from-gold-400 hover:to-gold-500 hover:text-navy-900 text-navy-700 font-semibold py-3 rounded-xl transition-all duration-300 text-sm">
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        Enquire Now
+                    </a>
+                </div>
+
+                <!-- ICWA / CMA -->
+                <div class="course-card bg-white rounded-2xl p-6 border border-navy-100/50 shadow-sm reveal" style="transition-delay: 0.4s;">
+                    <div class="card-icon w-14 h-14 bg-gradient-to-br from-navy-600 to-navy-800 rounded-xl flex items-center justify-center mb-5 shadow-lg">
+                        <i data-lucide="bar-chart-3" class="w-6 h-6 text-gold-400"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-navy-900 mb-2">ICWA / CMA</h3>
+                    <p class="text-navy-500 text-sm mb-4 leading-relaxed">Cost & Management Accountancy preparation with industry-relevant skills and exam strategies.</p>
+                    <div class="flex items-center gap-2 text-sm text-navy-400 mb-5">
+                        <i data-lucide="clock" class="w-4 h-4"></i>
+                        <span>12 Months Program</span>
+                    </div>
+                    <a href="#contact" class="w-full inline-flex items-center justify-center gap-2 bg-navy-50 hover:bg-gradient-to-r hover:from-gold-400 hover:to-gold-500 hover:text-navy-900 text-navy-700 font-semibold py-3 rounded-xl transition-all duration-300 text-sm">
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        Enquire Now
+                    </a>
+                </div>
+
+                <!-- UPSC -->
+                <div class="course-card bg-white rounded-2xl p-6 border border-navy-100/50 shadow-sm reveal" style="transition-delay: 0.45s;">
+                    <div class="card-icon w-14 h-14 bg-gradient-to-br from-navy-600 to-navy-800 rounded-xl flex items-center justify-center mb-5 shadow-lg">
+                        <i data-lucide="landmark" class="w-6 h-6 text-gold-400"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-navy-900 mb-2">UPSC Preparation</h3>
+                    <p class="text-navy-500 text-sm mb-4 leading-relaxed">Complete UPSC Civil Services preparation with General Studies, CSAT & optional subject coaching.</p>
+                    <div class="flex items-center gap-2 text-sm text-navy-400 mb-5">
+                        <i data-lucide="clock" class="w-4 h-4"></i>
+                        <span>12-18 Months</span>
+                    </div>
+                    <a href="#contact" class="w-full inline-flex items-center justify-center gap-2 bg-navy-50 hover:bg-gradient-to-r hover:from-gold-400 hover:to-gold-500 hover:text-navy-900 text-navy-700 font-semibold py-3 rounded-xl transition-all duration-300 text-sm">
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        Enquire Now
+                    </a>
+                </div>
+
+                <!-- UGC-NET -->
+                <div class="course-card bg-white rounded-2xl p-6 border border-navy-100/50 shadow-sm reveal" style="transition-delay: 0.5s;">
+                    <div class="card-icon w-14 h-14 bg-gradient-to-br from-navy-600 to-navy-800 rounded-xl flex items-center justify-center mb-5 shadow-lg">
+                        <i data-lucide="file-text" class="w-6 h-6 text-gold-400"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-navy-900 mb-2">UGC-NET</h3>
+                    <p class="text-navy-500 text-sm mb-4 leading-relaxed">Structured UGC-NET coaching for Commerce subject with Paper I & Paper II coverage.</p>
+                    <div class="flex items-center gap-2 text-sm text-navy-400 mb-5">
+                        <i data-lucide="clock" class="w-4 h-4"></i>
+                        <span>6-8 Months</span>
+                    </div>
+                    <a href="#contact" class="w-full inline-flex items-center justify-center gap-2 bg-navy-50 hover:bg-gradient-to-r hover:from-gold-400 hover:to-gold-500 hover:text-navy-900 text-navy-700 font-semibold py-3 rounded-xl transition-all duration-300 text-sm">
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        Enquire Now
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===================== WHY CHOOSE US ===================== -->
+    <section id="why-us" class="py-24 bg-navy-900 relative overflow-hidden">
+        <!-- Decorative background -->
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute top-0 left-0 w-96 h-96 bg-gold-400 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
+            <div class="absolute bottom-0 right-0 w-96 h-96 bg-gold-400 rounded-full blur-3xl translate-x-1/2 translate-y-1/2"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <span class="text-gold-400 font-semibold text-sm tracking-widest uppercase">Our Strengths</span>
+                <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-bold text-white mt-3 mb-4">
+                    Why Choose Deep Academy
+                </h2>
+                <div class="section-divider mx-auto mb-6"></div>
+                <p class="text-white/60 max-w-2xl mx-auto text-lg">
+                    We combine expert teaching with personalized attention to help every student reach their full potential.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Feature 1 -->
+                <div class="feature-card bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/10 text-center reveal" style="transition-delay: 0.05s;">
+                    <div class="feature-icon w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-5">
+                        <i data-lucide="users" class="w-7 h-7 text-gold-400"></i>
+                    </div>
+                    <h3 class="text-white font-bold text-lg mb-2">Experienced Faculty</h3>
+                    <p class="text-white/50 text-sm leading-relaxed">Highly qualified & experienced teachers with proven track records.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/10 text-center reveal" style="transition-delay: 0.1s;">
+                    <div class="feature-icon w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-5">
+                        <i data-lucide="lightbulb" class="w-7 h-7 text-gold-400"></i>
+                    </div>
+                    <h3 class="text-white font-bold text-lg mb-2">Concept-Based Learning</h3>
+                    <p class="text-white/50 text-sm leading-relaxed">Deep understanding over rote learning for lasting knowledge.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/10 text-center reveal" style="transition-delay: 0.15s;">
+                    <div class="feature-icon w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-5">
+                        <i data-lucide="user-check" class="w-7 h-7 text-gold-400"></i>
+                    </div>
+                    <h3 class="text-white font-bold text-lg mb-2">Small Batch Size</h3>
+                    <p class="text-white/50 text-sm leading-relaxed">Limited seats per batch for focused, individual attention.</p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feature-card bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/10 text-center reveal" style="transition-delay: 0.2s;">
+                    <div class="feature-icon w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-5">
+                        <i data-lucide="clipboard-check" class="w-7 h-7 text-gold-400"></i>
+                    </div>
+                    <h3 class="text-white font-bold text-lg mb-2">Regular Tests</h3>
+                    <p class="text-white/50 text-sm leading-relaxed">Frequent assessments to track progress and build confidence.</p>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="feature-card bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/10 text-center reveal" style="transition-delay: 0.25s;">
+                    <div class="feature-icon w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-5">
+                        <i data-lucide="heart-handshake" class="w-7 h-7 text-gold-400"></i>
+                    </div>
+                    <h3 class="text-white font-bold text-lg mb-2">Personal Mentorship</h3>
+                    <p class="text-white/50 text-sm leading-relaxed">One-on-one mentoring for academic & career guidance.</p>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="feature-card bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/10 text-center reveal" style="transition-delay: 0.3s;">
+                    <div class="feature-icon w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-5">
+                        <i data-lucide="message-circle" class="w-7 h-7 text-gold-400"></i>
+                    </div>
+                    <h3 class="text-white font-bold text-lg mb-2">Doubt Sessions</h3>
+                    <p class="text-white/50 text-sm leading-relaxed">Dedicated doubt-clearing sessions for complete understanding.</p>
+                </div>
+
+                <!-- Feature 7 -->
+                <div class="feature-card bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/10 text-center reveal" style="transition-delay: 0.35s;">
+                    <div class="feature-icon w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-5">
+                        <i data-lucide="compass" class="w-7 h-7 text-gold-400"></i>
+                    </div>
+                    <h3 class="text-white font-bold text-lg mb-2">Career Guidance</h3>
+                    <p class="text-white/50 text-sm leading-relaxed">Expert career counselling to choose the right path ahead.</p>
+                </div>
+
+                <!-- Feature 8 -->
+                <div class="feature-card bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/10 text-center reveal" style="transition-delay: 0.4s;">
+                    <div class="feature-icon w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-5">
+                        <i data-lucide="target" class="w-7 h-7 text-gold-400"></i>
+                    </div>
+                    <h3 class="text-white font-bold text-lg mb-2">Exam-Oriented Prep</h3>
+                    <p class="text-white/50 text-sm leading-relaxed">Strategic preparation aligned with latest exam patterns.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===================== ACHIEVEMENTS ===================== -->
+    <section id="achievements" class="py-24 bg-gradient-to-br from-navy-800 via-navy-900 to-navy-950 relative overflow-hidden">
+        <!-- Decorative -->
+        <div class="absolute inset-0">
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-gold-400/5 rounded-full blur-3xl"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <span class="text-gold-400 font-semibold text-sm tracking-widest uppercase">Our Track Record</span>
+                <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-bold text-white mt-3 mb-4">
+                    Achievements That Speak
+                </h2>
+                <div class="section-divider mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-10">
+                <!-- Counter 1 -->
+                <div class="text-center reveal" style="transition-delay: 0.05s;">
+                    <div class="w-20 h-20 bg-gradient-to-br from-gold-400/20 to-gold-500/10 rounded-2xl flex items-center justify-center mx-auto mb-4 border border-gold-400/20">
+                        <i data-lucide="star" class="w-8 h-8 text-gold-400"></i>
+                    </div>
+                    <div class="text-4xl sm:text-5xl font-bold text-white mb-2">
+                        <span class="counter-value" data-target="4.9" data-decimal="true">0</span>
+                    </div>
+                    <p class="text-gold-400 font-semibold text-sm">Google Rating</p>
+                    <p class="text-white/40 text-xs mt-1">Highest in region</p>
+                </div>
+
+                <!-- Counter 2 -->
+                <div class="text-center reveal" style="transition-delay: 0.15s;">
+                    <div class="w-20 h-20 bg-gradient-to-br from-gold-400/20 to-gold-500/10 rounded-2xl flex items-center justify-center mx-auto mb-4 border border-gold-400/20">
+                        <i data-lucide="message-square" class="w-8 h-8 text-gold-400"></i>
+                    </div>
+                    <div class="text-4xl sm:text-5xl font-bold text-white mb-2">
+                        <span class="counter-value" data-target="33">0</span><span class="text-gold-400">+</span>
+                    </div>
+                    <p class="text-gold-400 font-semibold text-sm">Google Reviews</p>
+                    <p class="text-white/40 text-xs mt-1">Verified reviews</p>
+                </div>
+
+                <!-- Counter 3 -->
+                <div class="text-center reveal" style="transition-delay: 0.25s;">
+                    <div class="w-20 h-20 bg-gradient-to-br from-gold-400/20 to-gold-500/10 rounded-2xl flex items-center justify-center mx-auto mb-4 border border-gold-400/20">
+                        <i data-lucide="users" class="w-8 h-8 text-gold-400"></i>
+                    </div>
+                    <div class="text-4xl sm:text-5xl font-bold text-white mb-2">
+                        <span class="counter-value" data-target="1000">0</span><span class="text-gold-400">+</span>
+                    </div>
+                    <p class="text-gold-400 font-semibold text-sm">Students Guided</p>
+                    <p class="text-white/40 text-xs mt-1">And counting</p>
+                </div>
+
+                <!-- Counter 4 -->
+                <div class="text-center reveal" style="transition-delay: 0.35s;">
+                    <div class="w-20 h-20 bg-gradient-to-br from-gold-400/20 to-gold-500/10 rounded-2xl flex items-center justify-center mx-auto mb-4 border border-gold-400/20">
+                        <i data-lucide="trophy" class="w-8 h-8 text-gold-400"></i>
+                    </div>
+                    <div class="text-4xl sm:text-5xl font-bold text-white mb-2">
+                        <span class="text-gold-400">★</span>
+                    </div>
+                    <p class="text-gold-400 font-semibold text-sm">Excellent Results</p>
+                    <p class="text-white/40 text-xs mt-1">Consistently outstanding</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===================== STUDENT REVIEWS ===================== -->
+    <section id="reviews" class="py-24 bg-gradient-to-b from-white to-navy-50/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <span class="text-gold-500 font-semibold text-sm tracking-widest uppercase">Student Voices</span>
+                <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-bold text-navy-900 mt-3 mb-4">
+                    What Our Students Say
+                </h2>
+                <div class="section-divider mx-auto mb-6"></div>
+                <p class="text-navy-600 max-w-2xl mx-auto text-lg">
+                    Real reviews from our students who have achieved their goals with Deep Academy.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="testimonial-card bg-white rounded-2xl p-8 border border-navy-100/50 shadow-sm reveal" style="transition-delay: 0.05s;">
+                    <div class="flex items-center gap-1 mb-4">
+                        <span class="text-gold-400 text-lg">★★★★★</span>
+                    </div>
+                    <p class="text-navy-600 leading-relaxed mb-6 italic">"Deep Academy transformed my approach to CA preparation. The faculty breaks down complex topics into easy-to-understand concepts. Cleared CA Foundation in first attempt!"</p>
+                    <div class="flex items-center gap-3 pt-4 border-t border-navy-100/50">
+                        <div class="w-11 h-11 bg-gradient-to-br from-navy-600 to-navy-800 rounded-full flex items-center justify-center text-white font-bold text-sm">RK</div>
+                        <div>
+                            <p class="font-semibold text-navy-900 text-sm">Rajveer Kaur</p>
+                            <p class="text-navy-400 text-xs flex items-center gap-1">
+                                <svg width="12" height="12" viewBox="0 0 24 24" class="text-blue-500"><path fill="currentColor" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path fill="currentColor" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="currentColor" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="currentColor" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+                                Google Review
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="testimonial-card bg-white rounded-2xl p-8 border border-navy-100/50 shadow-sm reveal" style="transition-delay: 0.15s;">
+                    <div class="flex items-center gap-1 mb-4">
+                        <span class="text-gold-400 text-lg">★★★★★</span>
+                    </div>
+                    <p class="text-navy-600 leading-relaxed mb-6 italic">"Best commerce coaching in Patiala without a doubt. The personal mentorship and small batch sizes make a huge difference. Scored 95% in +2 Commerce boards!"</p>
+                    <div class="flex items-center gap-3 pt-4 border-t border-navy-100/50">
+                        <div class="w-11 h-11 bg-gradient-to-br from-gold-500 to-gold-600 rounded-full flex items-center justify-center text-white font-bold text-sm">AS</div>
+                        <div>
+                            <p class="font-semibold text-navy-900 text-sm">Arjun Singh</p>
+                            <p class="text-navy-400 text-xs flex items-center gap-1">
+                                <svg width="12" height="12" viewBox="0 0 24 24" class="text-blue-500"><path fill="currentColor" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path fill="currentColor" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="currentColor" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="currentColor" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+                                Google Review
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="testimonial-card bg-white rounded-2xl p-8 border border-navy-100/50 shadow-sm reveal" style="transition-delay: 0.25s;">
+                    <div class="flex items-center gap-1 mb-4">
+                        <span class="text-gold-400 text-lg">★★★★★</span>
+                    </div>
+                    <p class="text-navy-600 leading-relaxed mb-6 italic">"The UGC-NET coaching here is exceptional. Systematic coverage of the syllabus, regular mock tests and excellent study material. Cleared NET in my first attempt!"</p>
+                    <div class="flex items-center gap-3 pt-4 border-t border-navy-100/50">
+                        <div class="w-11 h-11 bg-gradient-to-br from-navy-600 to-navy-800 rounded-full flex items-center justify-center text-white font-bold text-sm">PS</div>
+                        <div>
+                            <p class="font-semibold text-navy-900 text-sm">Priya Sharma</p>
+                            <p class="text-navy-400 text-xs flex items-center gap-1">
+                                <svg width="12" height="12" viewBox="0 0 24 24" class="text-blue-500"><path fill="currentColor" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path fill="currentColor" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="currentColor" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="currentColor" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+                                Google Review
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 4 -->
+                <div class="testimonial-card bg-white rounded-2xl p-8 border border-navy-100/50 shadow-sm reveal" style="transition-delay: 0.35s;">
+                    <div class="flex items-center gap-1 mb-4">
+                        <span class="text-gold-400 text-lg">★★★★★</span>
+                    </div>
+                    <p class="text-navy-600 leading-relaxed mb-6 italic">"I joined Deep Academy for CS preparation and the experience has been amazing. The faculty is very supportive and the doubt sessions are incredibly helpful."</p>
+                    <div class="flex items-center gap-3 pt-4 border-t border-navy-100/50">
+                        <div class="w-11 h-11 bg-gradient-to-br from-gold-500 to-gold-600 rounded-full flex items-center justify-center text-white font-bold text-sm">MG</div>
+                        <div>
+                            <p class="font-semibold text-navy-900 text-sm">Manpreet Gill</p>
+                            <p class="text-navy-400 text-xs flex items-center gap-1">
+                                <svg width="12" height="12" viewBox="0 0 24 24" class="text-blue-500"><path fill="currentColor" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path fill="currentColor" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="currentColor" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="currentColor" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+                                Google Review
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 5 -->
+                <div class="testimonial-card bg-white rounded-2xl p-8 border border-navy-100/50 shadow-sm reveal" style="transition-delay: 0.45s;">
+                    <div class="flex items-center gap-1 mb-4">
+                        <span class="text-gold-400 text-lg">★★★★★</span>
+                    </div>
+                    <p class="text-navy-600 leading-relaxed mb-6 italic">"Deep Academy has the best faculty for B.Com and M.Com in the entire Patiala region. Their concept-based approach helps you understand, not just memorize."</p>
+                    <div class="flex items-center gap-3 pt-4 border-t border-navy-100/50">
+                        <div class="w-11 h-11 bg-gradient-to-br from-navy-600 to-navy-800 rounded-full flex items-center justify-center text-white font-bold text-sm">HK</div>
+                        <div>
+                            <p class="font-semibold text-navy-900 text-sm">Harleen Kaur</p>
+                            <p class="text-navy-400 text-xs flex items-center gap-1">
+                                <svg width="12" height="12" viewBox="0 0 24 24" class="text-blue-500"><path fill="currentColor" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path fill="currentColor" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="currentColor" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="currentColor" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+                                Google Review
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 6 -->
+                <div class="testimonial-card bg-white rounded-2xl p-8 border border-navy-100/50 shadow-sm reveal" style="transition-delay: 0.55s;">
+                    <div class="flex items-center gap-1 mb-4">
+                        <span class="text-gold-400 text-lg">★★★★★</span>
+                    </div>
+                    <p class="text-navy-600 leading-relaxed mb-6 italic">"Joined for UPSC preparation. The guidance and study plan provided here is top-notch. The regular tests keep you on track and the mentorship is invaluable."</p>
+                    <div class="flex items-center gap-3 pt-4 border-t border-navy-100/50">
+                        <div class="w-11 h-11 bg-gradient-to-br from-gold-500 to-gold-600 rounded-full flex items-center justify-center text-white font-bold text-sm">GS</div>
+                        <div>
+                            <p class="font-semibold text-navy-900 text-sm">Gurpreet Singh</p>
+                            <p class="text-navy-400 text-xs flex items-center gap-1">
+                                <svg width="12" height="12" viewBox="0 0 24 24" class="text-blue-500"><path fill="currentColor" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path fill="currentColor" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="currentColor" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="currentColor" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+                                Google Review
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===================== GALLERY ===================== -->
+    <section id="gallery" class="py-24 bg-navy-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <span class="text-gold-400 font-semibold text-sm tracking-widest uppercase">Campus Life</span>
+                <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-bold text-white mt-3 mb-4">
+                    Our Learning Environment
+                </h2>
+                <div class="section-divider mx-auto mb-6"></div>
+                <p class="text-white/60 max-w-2xl mx-auto text-lg">
+                    Take a glimpse into our modern classrooms and vibrant learning spaces.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <!-- Gallery Item 1 -->
+                <div class="gallery-item rounded-2xl overflow-hidden relative cursor-pointer sm:col-span-2 sm:row-span-2 reveal" onclick="openLightbox(this)">
+                    <img src="images/classroom.png" alt="Modern Classroom at Deep Academy" class="w-full h-full object-cover aspect-square sm:aspect-auto sm:h-full">
+                    <div class="gallery-overlay absolute inset-0 bg-gradient-to-t from-navy-900/90 via-navy-900/20 to-transparent flex items-end p-6">
+                        <div>
+                            <p class="text-white font-bold text-lg">Modern Classrooms</p>
+                            <p class="text-white/60 text-sm">Smart classrooms with latest tech</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 2 -->
+                <div class="gallery-item rounded-2xl overflow-hidden relative cursor-pointer reveal" onclick="openLightbox(this)" style="transition-delay: 0.1s;">
+                    <img src="images/students.png" alt="Students at Deep Academy" class="w-full h-full object-cover aspect-square">
+                    <div class="gallery-overlay absolute inset-0 bg-gradient-to-t from-navy-900/90 via-navy-900/20 to-transparent flex items-end p-4">
+                        <div>
+                            <p class="text-white font-bold">Our Students</p>
+                            <p class="text-white/60 text-xs">Future leaders</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 3 -->
+                <div class="gallery-item rounded-2xl overflow-hidden relative cursor-pointer reveal" onclick="openLightbox(this)" style="transition-delay: 0.15s;">
+                    <img src="images/faculty.png" alt="Faculty at Deep Academy" class="w-full h-full object-cover aspect-square">
+                    <div class="gallery-overlay absolute inset-0 bg-gradient-to-t from-navy-900/90 via-navy-900/20 to-transparent flex items-end p-4">
+                        <div>
+                            <p class="text-white font-bold">Expert Faculty</p>
+                            <p class="text-white/60 text-xs">Experienced mentors</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 4 -->
+                <div class="gallery-item rounded-2xl overflow-hidden relative cursor-pointer sm:col-span-2 reveal" onclick="openLightbox(this)" style="transition-delay: 0.2s;">
+                    <img src="images/study-environment.png" alt="Study Environment at Deep Academy" class="w-full h-48 sm:h-56 object-cover">
+                    <div class="gallery-overlay absolute inset-0 bg-gradient-to-t from-navy-900/90 via-navy-900/20 to-transparent flex items-end p-4">
+                        <div>
+                            <p class="text-white font-bold">Study Environment</p>
+                            <p class="text-white/60 text-xs">Focused & peaceful atmosphere</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <button class="absolute top-6 right-6 text-white z-10" aria-label="Close lightbox">
+            <i data-lucide="x" class="w-8 h-8"></i>
+        </button>
+        <img id="lightboxImg" src="" alt="Gallery image" class="max-w-[90vw] max-h-[85vh] object-contain rounded-xl">
+    </div>
+
+
+    <!-- ===================== ADMISSION CTA ===================== -->
+    <section class="py-24 bg-gradient-to-br from-gold-400 via-gold-500 to-gold-600 relative overflow-hidden">
+        <!-- Decorative -->
+        <div class="absolute inset-0">
+            <div class="absolute top-0 right-0 w-80 h-80 bg-white/10 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-0 left-0 w-96 h-96 bg-navy-900/10 rounded-full blur-3xl"></div>
+        </div>
+
+        <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="reveal">
+                <div class="inline-flex items-center gap-2 bg-navy-900/10 rounded-full px-5 py-2 mb-8">
+                    <span class="w-2 h-2 bg-navy-900 rounded-full animate-pulse"></span>
+                    <span class="text-navy-900 text-sm font-bold tracking-wide uppercase">Limited Seats Available</span>
+                </div>
+                <h2 class="font-heading text-4xl sm:text-5xl md:text-6xl font-bold text-navy-900 mb-6">
+                    Admissions Open
+                </h2>
+                <p class="text-navy-900/70 text-xl mb-10 max-w-2xl mx-auto">
+                    Start Your Success Journey Today.<br>
+                    Enroll now and take the first step towards a brilliant career.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="tel:07009288601" class="group bg-navy-900 text-white px-10 py-4 rounded-full text-lg font-bold hover:bg-navy-800 transition-all duration-300 flex items-center justify-center gap-3 shadow-xl">
+                        <i data-lucide="phone" class="w-5 h-5"></i>
+                        Call Now
+                        <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                    <a href="https://wa.me/917009288601?text=Hi%2C%20I%20am%20interested%20in%20admission%20at%20Deep%20Academy.%20Please%20share%20details." target="_blank" class="group bg-white text-navy-900 px-10 py-4 rounded-full text-lg font-bold hover:shadow-xl transition-all duration-300 flex items-center justify-center gap-3">
+                        <svg class="w-5 h-5 text-green-600" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        WhatsApp Us
+                        <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===================== CONTACT SECTION ===================== -->
+    <section id="contact" class="py-24 bg-gradient-to-b from-white to-navy-50/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <span class="text-gold-500 font-semibold text-sm tracking-widest uppercase">Get In Touch</span>
+                <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-bold text-navy-900 mt-3 mb-4">
+                    Contact Us
+                </h2>
+                <div class="section-divider mx-auto mb-6"></div>
+                <p class="text-navy-600 max-w-2xl mx-auto text-lg">
+                    Have questions? Reach out to us and we'll get back to you promptly.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Contact Info + Map -->
+                <div class="space-y-8 reveal-left">
+                    <!-- Contact Cards -->
+                    <div class="bg-white rounded-2xl p-8 border border-navy-100/50 shadow-sm">
+                        <h3 class="font-heading font-bold text-xl text-navy-900 mb-6">Reach Us</h3>
+
+                        <div class="space-y-6">
+                            <a href="tel:07009288601" class="flex items-start gap-4 group">
+                                <div class="w-12 h-12 bg-gradient-to-br from-gold-400 to-gold-500 rounded-xl flex items-center justify-center flex-shrink-0 group-hover:shadow-lg group-hover:shadow-gold-400/30 transition-shadow">
+                                    <i data-lucide="phone" class="w-5 h-5 text-navy-900"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-navy-900">Phone</p>
+                                    <p class="text-navy-500 group-hover:text-gold-500 transition-colors">070092 88601</p>
+                                </div>
+                            </a>
+
+                            <a href="https://wa.me/917009288601" target="_blank" class="flex items-start gap-4 group">
+                                <div class="w-12 h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-xl flex items-center justify-center flex-shrink-0 group-hover:shadow-lg group-hover:shadow-green-500/30 transition-shadow">
+                                    <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-navy-900">WhatsApp</p>
+                                    <p class="text-navy-500 group-hover:text-green-500 transition-colors">Chat with us instantly</p>
+                                </div>
+                            </a>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 bg-gradient-to-br from-navy-600 to-navy-800 rounded-xl flex items-center justify-center flex-shrink-0">
+                                    <i data-lucide="map-pin" class="w-5 h-5 text-gold-400"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-navy-900">Address</p>
+                                    <p class="text-navy-500">54, Model Town,<br>Patiala, Punjab – 147001</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 bg-gradient-to-br from-navy-600 to-navy-800 rounded-xl flex items-center justify-center flex-shrink-0">
+                                    <i data-lucide="clock" class="w-5 h-5 text-gold-400"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-navy-900">Hours</p>
+                                    <p class="text-navy-500">Mon – Sat: 8:00 AM – 8:00 PM<br>Sunday: By Appointment</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Google Map -->
+                    <div class="rounded-2xl overflow-hidden shadow-sm border border-navy-100/50 h-64">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3440.0!2d76.393!3d30.34!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2s54%2C+Model+Town%2C+Patiala%2C+Punjab+147001!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Deep Academy Location"
+                        ></iframe>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="reveal-right">
+                    <div class="bg-white rounded-2xl p-8 border border-navy-100/50 shadow-sm">
+                        <h3 class="font-heading font-bold text-xl text-navy-900 mb-2">Enquire Now</h3>
+                        <p class="text-navy-500 text-sm mb-8">Fill in the form and we'll get back to you within 24 hours.</p>
+
+                        <form id="contactForm" class="space-y-5" onsubmit="handleSubmit(event)">
+                            <div>
+                                <label for="name" class="block text-sm font-semibold text-navy-900 mb-2">Full Name *</label>
+                                <input type="text" id="name" name="name" required placeholder="Enter your full name"
+                                    class="form-input w-full px-4 py-3.5 rounded-xl border border-navy-200 focus:outline-none transition-all duration-300 text-navy-900 placeholder-navy-300 bg-navy-50/30">
+                            </div>
+
+                            <div>
+                                <label for="phone" class="block text-sm font-semibold text-navy-900 mb-2">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number"
+                                    class="form-input w-full px-4 py-3.5 rounded-xl border border-navy-200 focus:outline-none transition-all duration-300 text-navy-900 placeholder-navy-300 bg-navy-50/30">
+                            </div>
+
+                            <div>
+                                <label for="course" class="block text-sm font-semibold text-navy-900 mb-2">Course Interested *</label>
+                                <select id="course" name="course" required
+                                    class="form-input w-full px-4 py-3.5 rounded-xl border border-navy-200 focus:outline-none transition-all duration-300 text-navy-900 bg-navy-50/30 appearance-none cursor-pointer">
+                                    <option value="" disabled selected>Select a course</option>
+                                    <option value="+1 Commerce">+1 Commerce</option>
+                                    <option value="+2 Commerce">+2 Commerce</option>
+                                    <option value="B.Com">B.Com</option>
+                                    <option value="M.Com">M.Com</option>
+                                    <option value="CA Foundation">CA Foundation</option>
+                                    <option value="CA Intermediate">CA Intermediate</option>
+                                    <option value="CS">CS (Company Secretary)</option>
+                                    <option value="ICWA/CMA">ICWA / CMA</option>
+                                    <option value="UPSC">UPSC Preparation</option>
+                                    <option value="UGC-NET">UGC-NET</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="message" class="block text-sm font-semibold text-navy-900 mb-2">Message</label>
+                                <textarea id="message" name="message" rows="4" placeholder="Tell us about your requirements..."
+                                    class="form-input w-full px-4 py-3.5 rounded-xl border border-navy-200 focus:outline-none transition-all duration-300 text-navy-900 placeholder-navy-300 bg-navy-50/30 resize-none"></textarea>
+                            </div>
+
+                            <button type="submit" id="submitBtn" class="w-full bg-gradient-to-r from-navy-700 to-navy-900 text-white py-4 rounded-xl font-bold text-base hover:shadow-xl hover:shadow-navy-900/30 transition-all duration-300 flex items-center justify-center gap-2">
+                                <i data-lucide="send" class="w-5 h-5"></i>
+                                Submit Enquiry
+                            </button>
+
+                            <!-- Success message -->
+                            <div id="formSuccess" class="hidden bg-green-50 border border-green-200 rounded-xl p-4 text-center">
+                                <p class="text-green-700 font-semibold">✅ Thank you! We'll contact you soon.</p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="bg-navy-950 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+                <!-- About -->
+                <div>
+                    <div class="flex items-center gap-3 mb-5">
+                        <div class="w-10 h-10 bg-gradient-to-br from-gold-400 to-gold-600 rounded-xl flex items-center justify-center">
+                            <span class="text-navy-900 font-heading font-bold text-lg">D</span>
+                        </div>
+                        <div>
+                            <p class="text-white font-heading font-bold leading-tight">Deep Academy</p>
+                            <p class="text-gold-400 text-xs">Commerce & Competition</p>
+                        </div>
+                    </div>
+                    <p class="text-white/50 text-sm leading-relaxed mb-5">
+                        Patiala's premier coaching institute for Commerce and Competition exams. Building futures since inception with quality education and expert mentorship.
+                    </p>
+                    <div class="flex items-center gap-2">
+                        <span class="text-gold-400 text-sm">⭐ 4.9</span>
+                        <span class="text-white/30 text-sm">|</span>
+                        <span class="text-white/50 text-sm">33+ Google Reviews</span>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold mb-5">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#hero" class="text-white/50 hover:text-gold-400 transition-colors text-sm">Home</a></li>
+                        <li><a href="#courses" class="text-white/50 hover:text-gold-400 transition-colors text-sm">Courses</a></li>
+                        <li><a href="#why-us" class="text-white/50 hover:text-gold-400 transition-colors text-sm">Why Choose Us</a></li>
+                        <li><a href="#achievements" class="text-white/50 hover:text-gold-400 transition-colors text-sm">Achievements</a></li>
+                        <li><a href="#reviews" class="text-white/50 hover:text-gold-400 transition-colors text-sm">Student Reviews</a></li>
+                        <li><a href="#gallery" class="text-white/50 hover:text-gold-400 transition-colors text-sm">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <!-- Courses -->
+                <div>
+                    <h4 class="text-white font-bold mb-5">Courses</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#contact" class="text-white/50 hover:text-gold-400 transition-colors text-sm">+1 / +2 Commerce</a></li>
+                        <li><a href="#contact" class="text-white/50 hover:text-gold-400 transition-colors text-sm">B.Com / M.Com</a></li>
+                        <li><a href="#contact" class="text-white/50 hover:text-gold-400 transition-colors text-sm">CA Foundation & Inter</a></li>
+                        <li><a href="#contact" class="text-white/50 hover:text-gold-400 transition-colors text-sm">CS (Company Secretary)</a></li>
+                        <li><a href="#contact" class="text-white/50 hover:text-gold-400 transition-colors text-sm">ICWA / CMA</a></li>
+                        <li><a href="#contact" class="text-white/50 hover:text-gold-400 transition-colors text-sm">UPSC & UGC-NET</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="text-white font-bold mb-5">Contact</h4>
+                    <div class="space-y-4">
+                        <a href="tel:07009288601" class="flex items-center gap-3 text-white/50 hover:text-gold-400 transition-colors text-sm">
+                            <i data-lucide="phone" class="w-4 h-4 text-gold-400 flex-shrink-0"></i>
+                            070092 88601
+                        </a>
+                        <div class="flex items-start gap-3 text-white/50 text-sm">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-gold-400 flex-shrink-0 mt-0.5"></i>
+                            54, Model Town,<br>Patiala, Punjab – 147001
+                        </div>
+                    </div>
+
+                    <!-- Social Icons -->
+                    <div class="flex items-center gap-3 mt-6">
+                        <a href="#" class="w-10 h-10 bg-white/5 hover:bg-gold-400 rounded-xl flex items-center justify-center text-white/50 hover:text-navy-900 transition-all duration-300" aria-label="Facebook">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/5 hover:bg-gold-400 rounded-xl flex items-center justify-center text-white/50 hover:text-navy-900 transition-all duration-300" aria-label="Instagram">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/5 hover:bg-gold-400 rounded-xl flex items-center justify-center text-white/50 hover:text-navy-900 transition-all duration-300" aria-label="YouTube">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        </a>
+                        <a href="https://wa.me/917009288601" target="_blank" class="w-10 h-10 bg-white/5 hover:bg-green-500 rounded-xl flex items-center justify-center text-white/50 hover:text-white transition-all duration-300" aria-label="WhatsApp">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom bar -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <p class="text-white/30 text-sm text-center sm:text-left">
+                    © 2025 Deep Academy – Academy of Commerce & Competition Exams. All rights reserved.
+                </p>
+                <p class="text-white/20 text-xs">
+                    54, Model Town, Patiala – 147001
+                </p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- ===================== FLOATING ELEMENTS ===================== -->
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/917009288601?text=Hi%2C%20I%20am%20interested%20in%20admission%20at%20Deep%20Academy.%20Please%20share%20details." 
+       target="_blank"
+       class="whatsapp-float fixed bottom-6 right-6 z-40 w-16 h-16 bg-green-500 hover:bg-green-600 rounded-full flex items-center justify-center shadow-2xl shadow-green-500/30 transition-all duration-300 group"
+       aria-label="Chat on WhatsApp">
+        <svg class="w-8 h-8 text-white group-hover:scale-110 transition-transform" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        <!-- Tooltip -->
+        <span class="absolute right-full mr-3 bg-white text-navy-900 text-sm font-semibold px-4 py-2 rounded-lg shadow-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap">
+            Chat with us! 💬
+        </span>
+    </a>
+
+    <!-- Floating Call Button (Mobile) -->
+    <a href="tel:07009288601" 
+       class="fixed bottom-6 left-6 z-40 w-14 h-14 bg-gradient-to-r from-gold-400 to-gold-500 rounded-full flex items-center justify-center shadow-2xl shadow-gold-400/30 animate-pulse-gold lg:hidden"
+       aria-label="Call Now">
+        <i data-lucide="phone" class="w-6 h-6 text-navy-900"></i>
+    </a>
+
+    <!-- Back to Top -->
+    <button id="backToTop" class="fixed bottom-24 right-6 z-40 w-12 h-12 bg-navy-900/80 backdrop-blur-sm hover:bg-navy-800 rounded-full items-center justify-center shadow-lg text-white transition-all duration-300 hidden"
+            onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">
+        <i data-lucide="chevron-up" class="w-5 h-5"></i>
+    </button>
+
+
+    <!-- ===================== JAVASCRIPT ===================== -->
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // ---- Sticky Navigation ----
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 80) {
+                navbar.classList.add('nav-scrolled');
+            } else {
+                navbar.classList.remove('nav-scrolled');
+            }
+        });
+
+        // ---- Mobile Menu ----
+        const menuBtn = document.getElementById('menuBtn');
+        const closeMenuBtn = document.getElementById('closeMenu');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        menuBtn.addEventListener('click', () => mobileMenu.classList.add('open'));
+        closeMenuBtn.addEventListener('click', () => mobileMenu.classList.remove('open'));
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.remove('open'));
+        });
+
+        // ---- Scroll Reveal ----
+        const revealElements = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // ---- Counter Animation ----
+        const counterElements = document.querySelectorAll('.counter-value');
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const el = entry.target;
+                    const target = parseFloat(el.dataset.target);
+                    const isDecimal = el.dataset.decimal === 'true';
+                    const duration = 2000;
+                    const start = performance.now();
+
+                    function animate(currentTime) {
+                        const elapsed = currentTime - start;
+                        const progress = Math.min(elapsed / duration, 1);
+                        // Ease out cubic
+                        const eased = 1 - Math.pow(1 - progress, 3);
+                        const current = eased * target;
+
+                        if (isDecimal) {
+                            el.textContent = current.toFixed(1);
+                        } else {
+                            el.textContent = Math.floor(current).toLocaleString();
+                        }
+
+                        if (progress < 1) {
+                            requestAnimationFrame(animate);
+                        }
+                    }
+
+                    requestAnimationFrame(animate);
+                    counterObserver.unobserve(el);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        counterElements.forEach(el => counterObserver.observe(el));
+
+        // ---- Gallery Lightbox ----
+        function openLightbox(el) {
+            const img = el.querySelector('img');
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightboxImg');
+            lightboxImg.src = img.src;
+            lightboxImg.alt = img.alt;
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeLightbox();
+        });
+
+        // ---- Contact Form ----
+        function handleSubmit(e) {
+            e.preventDefault();
+            const btn = document.getElementById('submitBtn');
+            const form = document.getElementById('contactForm');
+            const success = document.getElementById('formSuccess');
+
+            btn.disabled = true;
+            btn.innerHTML = '<svg class="animate-spin w-5 h-5 mr-2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4" fill="none" stroke-dasharray="31.4" stroke-dashoffset="10"/></svg> Sending...';
+
+            // Simulate form submission
+            setTimeout(() => {
+                btn.innerHTML = '✅ Sent Successfully!';
+                btn.classList.remove('from-navy-700', 'to-navy-900');
+                btn.classList.add('from-green-500', 'to-green-600');
+                success.classList.remove('hidden');
+
+                setTimeout(() => {
+                    form.reset();
+                    btn.disabled = false;
+                    btn.innerHTML = '<i data-lucide="send" class="w-5 h-5"></i> Submit Enquiry';
+                    btn.classList.remove('from-green-500', 'to-green-600');
+                    btn.classList.add('from-navy-700', 'to-navy-900');
+                    success.classList.add('hidden');
+                    lucide.createIcons();
+                }, 4000);
+            }, 1500);
+        }
+
+        // ---- Back to Top ----
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 600) {
+                backToTop.classList.remove('hidden');
+                backToTop.classList.add('flex');
+            } else {
+                backToTop.classList.add('hidden');
+                backToTop.classList.remove('flex');
+            }
+        });
+
+        // ---- Active Nav Link Highlighting ----
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('nav a[href^="#"]');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                if (window.scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('text-gold-400');
+                if (!link.classList.contains('bg-gradient-to-r')) {
+                    link.classList.add('text-white/80');
+                }
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('text-gold-400');
+                    link.classList.remove('text-white/80');
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
